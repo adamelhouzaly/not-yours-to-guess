@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protect us from AI profiling</title>
+<meta name="claude:search" content="An advocacy website about how artificial intelligence collects, infers and reuses personal information, with research evidence and a call to action for stronger privacy rules. Visitors try an interactive demo that shows how small clues add up to a profile, read the evidence, then copy a message and work through a personal privacy checklist. Dark plum poster style with rose accents, like a campaign microsite.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--bg2:#24152b;--bg3:#2f1d37;--ink:#fff;--mute:#cdbfd8;--rose:#ff8fa3;--dusk:#8f7aa8;--line:#3d2a47}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.05;margin:0}
+h2{font-weight:300;font-size:clamp(32px,5vw,50px);max-width:20ch}
+h3{font-weight:500;font-size:22px}
+p{margin:0}a{color:var(--rose)}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--mute);font-size:18px;max-width:62ch;margin-top:18px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font:600 16px Inter,sans-serif;text-decoration:none;border:1.5px solid var(--rose);cursor:pointer}
+.btn.p{background:var(--rose);color:#1a0f1f}.btn.g{background:transparent;color:var(--ink)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(26,15,31,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{font:700 19px "Inter Tight",sans-serif;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:9px;margin-right:auto}
+.logo svg{flex:none}
+nav .links{display:flex;gap:18px;overflow-x:auto}
+nav .links a{color:var(--mute);text-decoration:none;font-size:15px;white-space:nowrap;padding:8px 0}
+nav .links a:hover{color:var(--ink)}
+@media(max-width:640px){nav .links{width:100%;order:3;gap:16px}nav .btn{min-height:40px;padding:0 16px;font-size:15px}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 23 6v7c0 6-4.3 9.6-10 11C7.3 22.6 3 19 3 13V6z" fill="#ff8fa3"/><circle cx="13" cy="12" r="3.2" fill="#1a0f1f"/><path d="M11.6 14h2.8l.7 5h-4.2z" fill="#1a0f1f"/></svg>Not Yours to Guess</a>
+  <div class="links"><a href="#how">How it happens</a><a href="#demo">Try it</a><a href="#evidence">Evidence</a><a href="#fix">The fix</a><a href="#act">Act</a></div>
+  <a class="btn p" href="#act">Take action</a>
+</div></nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.hero h1{font-weight:300;font-size:clamp(40px,6.4vw,76px);letter-spacing:-.02em}
+.hero h1 b{font-weight:700}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1>AI learns what you <b>never told it.</b></h1>
+    <p class="lead">Chatbots and platforms can collect your data across services, guess sensitive details from ordinary posts, and reuse it far beyond what you agreed to. Companies should have to limit what they collect and ask before using it for anything new.</p>
+    <div class="cta"><a class="btn p" href="#act">Demand stronger rules</a><a class="btn g" href="#demo">See how it guesses</a></div>
+  </div>
+  <svg viewBox="0 0 560 470" role="img" aria-label="A chat conversation whose small details are pulled by lines into a profile card the user never filled in">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f1d37"/><stop offset="1" stop-color="#1a0f1f"/></linearGradient>
+      <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffb3c1"/><stop offset="1" stop-color="#ff8fa3"/></linearGradient>
+    </defs>
+    <rect x="0" y="0" width="560" height="470" rx="28" fill="url(#sky)"/>
+    <circle cx="470" cy="70" r="120" fill="#8f7aa8" opacity=".12"/>
+    <!-- phone -->
+    <rect x="44" y="70" width="220" height="370" rx="30" fill="#0f0812"/>
+    <rect x="54" y="80" width="200" height="350" rx="22" fill="#24152b"/>
+    <rect x="124" y="90" width="60" height="8" rx="4" fill="#0f0812"/>
+    <text x="74" y="126" fill="#cdbfd8" font-family="Inter" font-size="11">Gift helper</text>
+    <rect x="96" y="142" width="146" height="58" rx="14" fill="#8f7aa8"/>
+    <text fill="#fff" font-family="Inter" font-size="11.5"><tspan x="108" y="162">Gift ideas for my mom?</tspan><tspan x="108" y="178">Budget is <tspan font-weight="700" fill="#1a0f1f">$40</tspan>, I'll grab</tspan><tspan x="108" y="194">it on my way home</tspan></text>
+    <rect x="66" y="214" width="150" height="42" rx="14" fill="#3d2a47"/>
+    <text fill="#cdbfd8" font-family="Inter" font-size="11.5"><tspan x="78" y="232">Which stores are</tspan><tspan x="78" y="248">near you?</tspan></text>
+    <rect x="96" y="270" width="146" height="58" rx="14" fill="#8f7aa8"/>
+    <text fill="#fff" font-family="Inter" font-size="11.5"><tspan x="108" y="290">The mall by the</tspan><tspan x="108" y="306"><tspan font-weight="700" fill="#1a0f1f">7 train</tspan>, after my</tspan><tspan x="108" y="322"><tspan font-weight="700" fill="#1a0f1f">night class</tspan></tspan></text>
+    <rect x="66" y="342" width="120" height="30" rx="14" fill="#3d2a47"/>
+    <text x="78" y="361" fill="#cdbfd8" font-family="Inter" font-size="11.5">Great, here are 5…</text>
+    <!-- threads -->
+    <g fill="none" stroke="#ff8fa3" stroke-width="2" stroke-dasharray="5 6" opacity=".9">
+      <path d="M205 172 C300 160 320 150 352 150"/>
+      <path d="M232 302 C300 300 320 240 352 222"/>
+      <path d="M210 322 C310 360 330 300 352 290"/>
+    </g>
+    <g fill="#ff8fa3"><circle cx="205" cy="172" r="5"/><circle cx="232" cy="302" r="5"/><circle cx="210" cy="322" r="5"/></g>
+    <!-- profile card -->
+    <rect x="352" y="112" width="180" height="250" rx="20" fill="#0f0812" opacity=".5" transform="translate(8 10)"/>
+    <rect x="352" y="112" width="180" height="250" rx="20" fill="url(#card)"/>
+    <circle cx="390" cy="150" r="20" fill="#1a0f1f"/>
+    <circle cx="390" cy="144" r="7" fill="#ff8fa3"/><path d="M377 162a13 10 0 0 1 26 0z" fill="#ff8fa3"/>
+    <text x="420" y="146" fill="#1a0f1f" font-family="Inter Tight" font-weight="700" font-size="14">Inferred profile</text>
+    <text x="420" y="162" fill="#1a0f1f" font-family="Inter" font-size="10.5" opacity=".75">never entered by user</text>
+    <g font-family="Inter" font-size="11.5" fill="#1a0f1f">
+      <rect x="368" y="186" width="148" height="34" rx="9" fill="#fff" opacity=".55"/>
+      <text x="378" y="200" font-size="9.5" opacity=".7">Income</text><text x="378" y="214" font-weight="600">Tight budget</text>
+      <rect x="368" y="228" width="148" height="34" rx="9" fill="#fff" opacity=".55"/>
+      <text x="378" y="242" font-size="9.5" opacity=".7">Neighborhood</text><text x="378" y="256" font-weight="600">Near the 7 line</text>
+      <rect x="368" y="270" width="148" height="34" rx="9" fill="#fff" opacity=".55"/>
+      <text x="378" y="284" font-size="9.5" opacity=".7">Age / life stage</text><text x="378" y="298" font-weight="600">Likely a student</text>
+      <rect x="368" y="312" width="148" height="34" rx="9" fill="#1a0f1f"/>
+      <text x="378" y="333" fill="#ff8fa3" font-weight="600">Stored on account</text>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+#how{background:var(--bg2)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.three article{background:var(--bg3);border-radius:20px;padding:26px}
+.three .n{font:300 54px/1 "Inter Tight",sans-serif;color:var(--rose)}
+.three h3{margin:14px 0 10px}
+.three p{color:var(--mute)}
+@media(max-width:860px){.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="how"><div class="wrap">
+  <h2>Three ways AI takes more than you gave</h2>
+  <p class="lead">Companies have profiled people for generations. AI makes that profiling faster, deeper and harder to notice, often without consent or awareness.</p>
+  <div class="three" id="ways"></div>
+</div></section>
+
+<style>
+.demo .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--dusk);background:transparent;color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer;text-align:left}
+.chip[aria-pressed=true]{background:var(--dusk);border-color:var(--dusk)}
+.prof{background:var(--rose);color:#1a0f1f;border-radius:24px;padding:26px}
+.prof h3{font-weight:700}
+.prof .sub{font-size:14px;opacity:.75;margin-top:4px}
+.meter{height:12px;background:rgba(26,15,31,.18);border-radius:99px;margin:18px 0 6px;overflow:hidden}
+.meter i{display:block;height:100%;width:0;background:#1a0f1f;border-radius:99px;transition:width .4s}
+.rows{display:grid;gap:8px;margin-top:16px}
+.row{background:rgba(255,255,255,.5);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.row span{font-size:13.5px;opacity:.75}.row b{font-weight:600}
+.row.off b{opacity:.35;font-weight:500}
+.note{font-size:13.5px;color:var(--mute);margin-top:16px}
+@media(max-width:860px){.demo .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band demo" id="demo"><div class="wrap">
+  <div>
+    <h2>Try it: small clues, big guesses</h2>
+    <p class="lead">You ask a chatbot for gift ideas. Tap the details you might mention in passing and watch what a model could infer and save next to your account.</p>
+    <div class="chips" id="chips"></div>
+    <p class="note">Illustration based on the gift-shopping example in this essay and the inference findings of Staab et al. (2024). Not a real model.</p>
+  </div>
+  <div class="prof" aria-live="polite">
+    <h3>What the company now “knows”</h3>
+    <p class="sub">You entered none of this on a profile.</p>
+    <div class="meter"><i id="bar"></i></div>
+    <p id="pct" style="font-size:14px;font-weight:600">0 of 5 details inferred</p>
+    <div class="rows" id="rows"></div>
+  </div>
+</div></section>
+
+<style>
+#evidence{background:var(--bg2)}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:40px}
+.stat{background:var(--bg3);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.stat .big{font:300 clamp(44px,6vw,68px)/1 "Inter Tight",sans-serif;color:var(--rose)}
+.stat p{color:var(--mute)}
+.stat cite{font-style:normal;font-size:13.5px;color:var(--dusk);margin-top:auto}
+@media(max-width:760px){.stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="evidence"><div class="wrap">
+  <h2>The research is already in</h2>
+  <p class="lead">Studies and government investigations show the risk is not hypothetical.</p>
+  <div class="stats" id="stats"></div>
+</div></section>
+
+<style>
+.counter .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.quote{font:300 clamp(24px,3vw,34px)/1.2 "Inter Tight",sans-serif;border-left:3px solid var(--dusk);padding-left:22px}
+.counter p+p{margin-top:16px}
+.counter .body p{color:var(--mute)}
+.counter .body strong{color:var(--ink)}
+@media(max-width:860px){.counter .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band counter"><div class="wrap">
+  <div>
+    <h2>“But AI needs data to work.”</h2>
+    <p class="quote" style="margin-top:28px">True. That still doesn't explain keeping your voice recordings forever.</p>
+  </div>
+  <div class="body">
+    <p>Useful AI needs large, varied datasets. Nobody disputes that. But <strong>needing data is not the same as needing all of your data, indefinitely.</strong></p>
+    <p>In its 2023 complaint against Amazon, the United States alleged that Alexa's default settings kept voice recordings and transcripts, including children's, indefinitely, and that Amazon used them to improve speech recognition.</p>
+    <p>Rules that make companies justify what they collect, explain who can see it and delete it when it's no longer needed would still let them build good AI. They just move the responsibility to the companies holding the data.</p>
+  </div>
+</div></section>
+
+<style>
+#fix{background:var(--rose);color:#1a0f1f}
+#fix .lead{color:#3a2140}
+.steps{display:grid;gap:0;margin-top:40px;border-top:1.5px solid rgba(26,15,31,.25)}
+.step{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:20px;padding:22px 0;border-bottom:1.5px solid rgba(26,15,31,.25)}
+.step .stage{font:700 14px Inter,sans-serif;background:#1a0f1f;color:var(--rose);border-radius:99px;padding:6px 14px;justify-self:start;align-self:start}
+.step h3{font-weight:700;font-size:21px}
+.step p{margin-top:6px;color:#3a2140}
+@media(max-width:640px){.step{grid-template-columns:minmax(0,1fr);gap:10px}}
+</style>
+<section class="band" id="fix"><div class="wrap">
+  <h2>What we're asking for</h2>
+  <p class="lead">Six rules that put the burden on the companies collecting data, at every point where they can actually reduce the risk.</p>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+#act .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.msg{background:var(--bg2);border:1.5px solid var(--line);border-radius:20px;padding:22px;margin-top:26px}
+.msg textarea{width:100%;min-height:230px;background:transparent;color:var(--ink);border:0;font:16px/1.55 Inter,sans-serif;resize:vertical}
+.msg textarea:focus-visible{outline:none}
+.msg:focus-within{border-color:var(--rose)}
+.bar{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:14px}
+#copied{font-size:14px;color:var(--rose)}
+.check{background:var(--bg3);border-radius:20px;padding:26px}
+.check label{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.check label:last-of-type{border:0}
+.check input{width:22px;height:22px;accent-color:var(--rose);flex:none;margin-top:2px}
+.check .done{font:300 40px/1 "Inter Tight",sans-serif;color:var(--rose);margin-top:16px}
+@media(max-width:860px){#act .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="act"><div class="wrap">
+  <div>
+    <h2>Agreeing once shouldn't mean forever.</h2>
+    <p class="lead">Using a tool for one purpose should never hand a company permission for whatever comes next. Send this to your representatives, your school, or the apps you use. Edit it to make it yours.</p>
+    <div class="msg">
+      <label for="letter" style="font-size:14px;color:var(--mute)">Your message</label>
+      <textarea id="letter">Hello,
+
+I'm writing because AI systems now collect, combine and infer personal information in ways most people can't see or control. Research shows language models can guess details like location, income and sex from ordinary posts, and companies have collected data even from people who never signed up.
+
+I'm asking you to support rules that require companies to:
+• collect only the personal data they can justify,
+• get explicit consent before using it for a new purpose,
+• limit and delete sensitive details their AI infers,
+• protect people who never created an account, and
+• remove personal information from training data and test models before release.
+
+Agreeing to use a tool once should not give a company permission to use my information for whatever comes next.
+
+Thank you,
+</textarea>
+    </div>
+    <div class="bar"><button class="btn p" id="copy" type="button">Copy message</button><span id="copied" role="status"></span></div>
+  </div>
+  <div class="check">
+    <h3>Protect yourself today</h3>
+    <p style="color:var(--mute);margin:8px 0 10px">Rules take time. These habits don't.</p>
+    <div id="list"></div>
+    <p class="done" id="done">0 / 6</p>
+  </div>
+</div></section>
+
+<style>
+footer{background:#120a16;border-top:1px solid var(--line)}
+footer h3{font-size:18px;margin-bottom:14px}
+footer ol{margin:0;padding-left:20px;color:var(--mute);font-size:14.5px;display:grid;gap:8px;max-width:90ch}
+footer a{overflow-wrap:anywhere}
+footer .end{margin-top:30px;font-size:14px;color:var(--dusk)}
+</style>
+<footer class="band"><div class="wrap">
+  <h3>Sources</h3>
+  <ol id="src"></ol>
+  <p class="end">Not Yours to Guess · A call to action on AI and personal privacy</p>
+</div></footer>
+
+<script>
+{
+const ways=[
+ ["Collect and combine","Companies pull personal data from across services and feed it into algorithms and AI for ads and recommendations, sorting people into interest-based categories (FTC, 2024)."],
+ ["Infer what you hid","Models can work out sensitive traits like location, income, age or health from everyday writing, even if you never revealed them anywhere online (Staab et al., 2024)."],
+ ["Reuse without asking","Data shared for one purpose gets kept and reused for new ones, from training models to targeting ads, far beyond what users agreed to (Voloch & Hirschprung, 2026)."]
+];
+document.getElementById('ways').innerHTML=ways.map((w,i)=>`<article><div class="n">${i+1}</div><h3>${w[0]}</h3><p>${w[1]}</p></article>`).join('');
+
+const clues=[
+ {c:"“My budget is $40”",k:"Income",v:"Lower income bracket"},
+ {c:"“The mall by the 7 train”",k:"Neighborhood",v:"Lives near the 7 line"},
+ {c:"“After my night class”",k:"Life stage",v:"College student, around 18 to 24"},
+ {c:"“Gift for my mom”",k:"Family",v:"Close to a parent, gift-giving season"},
+ {c:"“On my way home at 9”",k:"Routine",v:"Home most evenings after 9"}
+];
+const on=new Set();
+const chips=document.getElementById('chips');
+chips.innerHTML=clues.map((x,i)=>`<button class="chip" type="button" id="clue${i}" aria-pressed="false" data-i="${i}">${x.c}</button>`).join('');
+function draw(){
+  document.getElementById('rows').innerHTML=clues.map((x,i)=>`<div class="row${on.has(i)?'':' off'}"><span>${x.k}</span><b>${on.has(i)?x.v:'Unknown'}</b></div>`).join('');
+  document.getElementById('bar').style.width=(on.size/clues.length*100)+'%';
+  document.getElementById('pct').textContent=on.size===clues.length?'5 of 5 details inferred. Enough to narrow down who and where you are.':`${on.size} of 5 details inferred`;
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const i=+b.dataset.i;on.has(i)?on.delete(i):on.add(i);b.setAttribute('aria-pressed',on.has(i));draw()});
+on.add(0);on.add(1);document.getElementById('clue0').setAttribute('aria-pressed','true');document.getElementById('clue1').setAttribute('aria-pressed','true');
+draw();
+
+const stats=[
+ ["Up to 85%","Top-1 accuracy large language models reached when inferring personal details such as location, income and sex from Reddit profiles.","Staab et al., ICLR 2024"],
+ ["Hundreds","Of passages researchers pulled straight out of GPT-2's training data, including names, phone numbers and email addresses.","Carlini et al., USENIX Security 2021"],
+ ["Indefinitely","How long Alexa's default settings saved voice recordings and transcripts, children's included, according to the government's complaint.","United States v. Amazon, 2023"],
+ ["Non-users too","Some companies reported taking in data about people who never signed up, through synced contact lists and advertiser-uploaded emails.","FTC, A Look Behind the Screens, 2024"]
+];
+document.getElementById('stats').innerHTML=stats.map(s=>`<div class="stat"><div class="big">${s[0]}</div><p>${s[1]}</p><cite>${s[2]}</cite></div>`).join('');
+
+const steps=[
+ ["Before collection","Collect only what you can justify","Companies must explain what personal data they gather, why, and who can access it."],
+ ["Before reuse","Ask again for every new purpose","Explicit consent before using data for anything beyond what people originally agreed to."],
+ ["After inference","Limit what AI guesses and keeps","Restrict which sensitive details are inferred and stored, lock down access, and delete them when no longer needed."],
+ ["For everyone","Protect people who never signed up","If a friend syncs contacts, your number shouldn't become the platform's data. Account settings alone can't fix this."],
+ ["Before training","Strip personal data from datasets","Limit personal information that goes into training data in the first place."],
+ ["Before release","Test for leaks","Check whether a model can reproduce identifying details before it reaches the public."]
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><span class="stage">${s[0]}</span><div><h3>${s[1]}</h3><p>${s[2]}</p></div></div>`).join('');
+
+const tips=["Before granting an app access, ask why it needs it","Turn off saved chat or voice history where you can","Skip details like location, school or budget in chatbot prompts","Review which apps can read your contacts","Delete old recordings and data you no longer need","Share this page with someone who uses AI daily"];
+let saved=[];try{saved=JSON.parse(localStorage.getItem('nytg-check')||'[]')}catch(e){}
+const list=document.getElementById('list');
+list.innerHTML=tips.map((t,i)=>`<label for="tip${i}"><input type="checkbox" id="tip${i}" ${saved.includes(i)?'checked':''}><span>${t}</span></label>`).join('');
+function count(){const c=[...list.querySelectorAll('input')].map((x,i)=>x.checked?i:-1).filter(i=>i>=0);document.getElementById('done').textContent=`${c.length} / ${tips.length}`;try{localStorage.setItem('nytg-check',JSON.stringify(c))}catch(e){}}
+list.addEventListener('change',count);count();
+
+document.getElementById('copy').addEventListener('click',async()=>{
+  const out=document.getElementById('copied');
+  try{await navigator.clipboard.writeText(document.getElementById('letter').value);out.textContent='Copied. Paste it into an email or form.'}
+  catch(e){const t=document.getElementById('letter');t.focus();t.select();out.textContent='Selected. Press Ctrl+C or Cmd+C to copy.'}
+});
+
+const src=[
+ ["Carlini, Nicholas, et al. “Extracting Training Data from Large Language Models.” USENIX Security 2021.","https://www.usenix.org/conference/usenixsecurity21/presentation/carlini-extracting"],
+ ["Federal Trade Commission. A Look Behind the Screens: Examining the Data Practices of Social Media and Video Streaming Services. Sept. 2024.","https://www.ftc.gov/reports/look-behind-screens-examining-data-practices-social-media-video-streaming-services"],
+ ["Staab, Robin, et al. “Beyond Memorization: Violating Privacy via Inference with Large Language Models.” ICLR 2024.","https://proceedings.iclr.cc/paper_files/paper/2024/hash/9028b8a3ca98f58e373f0c1497a17448-Abstract-Conference.html"],
+ ["United States v. Amazon.com, Inc. Complaint, W.D. Wash., 31 May 2023.","https://www.ftc.gov/system/files/ftc_gov/pdf/Amazon-Complaint-%28Dkt.1%29.pdf"],
+ ["Voloch, Nadav, and Ron S. Hirschprung. “Both Ends of Artificial Intelligence Impacting Privacy.” Frontiers in Artificial Intelligence, 2026.","https://doi.org/10.3389/frai.2026.1686454"],
+ ["Ye, Xiongbiao, et al. “Privacy and Personal Data Risk Governance for Generative Artificial Intelligence: A Chinese Perspective.” Telecommunications Policy, 2024.","https://doi.org/10.1016/j.telpol.2024.102851"]
+];
+document.getElementById('src').innerHTML=src.map(s=>`<li>${s[0]} <a href="${s[1]}">Link</a></li>`).join('');
+}
+</script>
+</body>
+</html>
